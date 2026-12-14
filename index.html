@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - KromaCoder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --primary: #3b82f6;
+            --primary-hover: #2563eb;
+            --accent: #8b5cf6;
+            --border: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .top-bar {
+            height: 4px;
+            background: linear-gradient(90deg, #00e5ff 0%, #3b82f6 50%, #8b5cf6 100%);
+            width: 100%;
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            background-color: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .brand span {
+            background: linear-gradient(90deg, #00e5ff, #8b5cf6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 50px 24px 80px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+        }
+
+        .meta-info {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .meta-info strong {
+            color: var(--text-main);
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 40px 0 16px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 6px;
+            height: 20px;
+            background: var(--primary);
+            border-radius: 3px;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin: 24px 0 10px;
+            color: #f8fafc;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-main);
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 24px;
+            padding-left: 0;
+        }
+
+        ul li {
+            position: relative;
+            margin-bottom: 12px;
+            padding: 12px 16px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        ul li strong {
+            color: #ffffff;
+        }
+
+        .highlight-list li {
+            border-left: 3px solid var(--accent);
+        }
+
+        .note {
+            background-color: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.25);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        .note strong {
+            color: var(--primary);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.15rem; }
+            .container { padding: 30px 16px 60px; }
+            ul li { padding: 10px 12px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar"></div>
+
+    <header>
+        <div class="brand">
+            <span>KromaCoder</span> | Política de Privacidade
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>POLÍTICA DE PRIVACIDADE</h1>
+        
+        <div class="meta-info">
+            <p><strong>Última atualização:</strong> 14 de Dezembro de 2026</p>
+            <p><strong>Desenvolvedora / Controladora:</strong> KromaCoder (Sistemas de Desenvolvimento)</p>
+            <p><strong>Abrangência:</strong> Ecossistema Mega (MegaBot, MegaFeed, MegaAI, MegaMod e MegaOS)</p>
+        </div>
+
+        <h2>1. INTRODUÇÃO E ESCOPO</h2>
+        <p>Esta Política de Privacidade descreve como a <strong>KromaCoder</strong> coleta, utiliza, armazena e protege as informações dos usuários ao interagir com qualquer aplicação do Ecossistema Mega no Discord. Ao utilizar nossos bots e sistemas, você concorda com as práticas aqui descritas, em conjunto com os nossos Termos de Uso.</p>
+        <div class="note">
+            <strong>Nota para o Portal do Desenvolvedor:</strong> Esta política cobre de forma unificada todas as aplicações desenvolvidas pela KromaCoder (MegaBot, MegaFeed, MegaAI, MegaMod e MegaOS).
+        </div>
+
+        <h2>2. DADOS COLETADOS</h2>
+        <p>Para o funcionamento adequado dos serviços, podemos coletar as seguintes categorias de dados:</p>
+
+        <h3>2.1. Dados de Identificação do Discord</h3>
+        <ul>
+            <li><strong>IDs Públicos do Discord:</strong> ID do usuário (<em>User ID</em>), ID do servidor (<em>Guild ID</em>), ID do canal (<em>Channel ID</em>) e ID da mensagem (<em>Message ID</em>).</li>
+            <li><strong>Metadados Públicos:</strong> Nome de usuário (<em>username</em>), apelido no servidor (<em>nickname</em>), avatar e cargos/status de impulsionador (<em>Booster</em>).</li>
+        </ul>
+
+        <h3>2.2. Dados de Jogo e Economia (MegaBot)</h3>
+        <ul>
+            <li><strong>Economia:</strong> Saldo em carteira, saldo no banco, patrimônio total, nível de profissão e histórico de transações/atividades.</li>
+            <li><strong>Pets e Inventário:</strong> Espécie do pet, raridade, nível, experiência (XP), status de fome/alegria/energia, itens, títulos, insígnias (<em>badges</em>) e conquistas.</li>
+            <li><strong>Interações Sociais:</strong> Relações de casamento/pedidos pendentes, lista de usuários seguidos e seguidores, histórico de curtidas e cooldowns (tempos de espera).</li>
+            <li><strong>Registros de Moderação Interna:</strong> Status de bloqueio/banimento no ecossistema, denúncias e horários de última atividade.</li>
+        </ul>
+
+        <h3>2.3. Conteúdo Publicado (MegaFeed)</h3>
+        <ul>
+            <li><strong>Publicações e Comentários:</strong> Textos enviados em posts, links compartilhados, URLs de mídias/anexos (imagens, GIFs, vídeos), hashtags e histórico de armazenamento para reconstrução visual dos posts.</li>
+            <li><strong>Interações:</strong> Comentários em tópicos e reações (curtidas).</li>
+        </ul>
+
+        <h3>2.4. Inteligência Artificial (MegaAI)</h3>
+        <ul>
+            <li><strong>Prompts e Mensagens:</strong> O texto que você envia ao MegaAI (via comando ou menção em posts) e os dados de contexto recente necessários para manter a continuidade da conversa.</li>
+            <li><strong>Mídias de Contexto:</strong> Imagens ou miniaturas anexadas em posts do MegaFeed quando o MegaAI é mencionado para comentá-las.</li>
+            <li><strong>Narração de Duelos:</strong> Dados das partidas de pets (poder, rounds, vencedor) usados para gerar a narração textual.</li>
+        </ul>
+
+        <h3>2.5. Configurações de Servidor e Suporte (MegaMod e MegaOS)</h3>
+        <ul>
+            <li><strong>Configurações do Servidor:</strong> IDs de canais configurados (feed, denúncias, tickets, sorteios), cargos de ping e painéis.</li>
+            <li><strong>Suporte e Formulários:</strong> Conteúdo enviado em tickets de atendimento, respostas de formulários de candidatura e histórico de ações administrativas.</li>
+        </ul>
+
+        <h2>3. COMO UTILIZAMOS OS DADOS</h2>
+        <p>Os dados coletados são utilizados exclusivamente para:</p>
+        <ul class="highlight-list">
+            <li><strong>Operação dos Serviços:</strong> Executar comandos, salvar progresso, processar duelos, sorteios, perfis e publicações.</li>
+            <li><strong>Segurança e Prevenção de Fraudes:</strong> Detectar multicontas, abuso de bugs, automação, evasão de banimentos e garantir o cumprimento dos Termos de Uso.</li>
+            <li><strong>Moderação e Suporte:</strong> Gerenciar tickets, denúncias, bloqueios e atender solicitações da comunidade.</li>
+            <li><strong>Funcionamento da IA:</strong> Processar mensagens e imagens para gerar respostas automáticas e narrações.</li>
+        </ul>
+
+        <h2>4. COMPARTILHAMENTO COM TERCEIROS</h2>
+        <p>A KromaCoder <strong>não vende, não aluga e não comercializa</strong> seus dados pessoais. O compartilhamento ocorre apenas com prestadores de serviço estritamente necessários para a operação:</p>
+        <ul>
+            <li><strong>Discord Inc.:</strong> Plataforma onde os bots operam, sujeita aos Termos e Política de Privacidade do Discord.</li>
+            <li><strong>Google (Gemini API):</strong> Quando você interage com o MegaAI, o texto da sua mensagem (e eventual imagem anexada no post) é transmitido à API do Google Gemini exclusivamente para gerar a resposta. O desenvolvedor não utiliza esses dados para outros fins.</li>
+            <li><strong>Infraestrutura e Banco de Dados:</strong> Serviços de hospedagem e armazenamento em nuvem (como a plataforma Bot Designer for Discord e servidores associados) usados para manter os bancos de dados dos bots.</li>
+        </ul>
+
+        <h2>5. RETENÇÃO E EXCLUSÃO DE DADOS</h2>
+        <p>Os dados são mantidos enquanto sua conta interagir com o ecossistema ou enquanto forem necessários para a segurança e integridade dos serviços.</p>
+        <ul>
+            <li><strong>Direito de Exclusão:</strong> Você pode solicitar a exclusão dos seus dados de jogo a qualquer momento entrando em contato com a equipe oficial no servidor <strong>KromaCoder | Central</strong>.</li>
+            <li><strong>Consequência da Exclusão:</strong> A remoção dos dados apagará permanentemente seu saldo, pet, perfil, publicações e progresso, não sendo possível recuperá-los.</li>
+            <li><strong>Retenção por Segurança:</strong> Registros de infrações graves e banimentos (<em>blacklist</em>) podem ser mantidos mesmo após a exclusão de dados de jogo para impedir o retorno de usuários banidos.</li>
+        </ul>
+
+        <h2>6. PRIVACIDADE DE MENORES</h2>
+        <p>Nossos serviços seguem a idade mínima exigida pelos Termos de Serviço do Discord (13 anos, ou a idade mínima legal em sua região). Não coletamos intencionalmente dados de crianças fora desses critérios. Caso identifiquemos o uso indevido por menores, os dados poderão ser removidos e o acesso bloqueado.</p>
+
+        <h2>7. SEGURANÇA DA INFORMAÇÃO</h2>
+        <p>Adotamos medidas técnicas e organizacionais para proteger os dados armazenados, incluindo restrição de acesso às chaves de API e bancos de dados apenas ao desenvolvedor responsável pela KromaCoder. Contudo, nenhum sistema é totalmente imune a falhas; não nos responsabilizamos por indisponibilidades ou perdas decorrentes de falhas na API do Discord ou eventos fora do nosso controle.</p>
+
+        <h2>8. ALTERAÇÕES NESTA POLÍTICA</h2>
+        <p>A KromaCoder reserva-se o direito de atualizar esta Política de Privacidade a qualquer momento para refletir novas funcionalidades ou exigências legais. Recomendamos revisar esta página periodicamente. O uso contínuo dos bots após alterações implica concordância com a versão atualizada.</p>
+
+        <h2>9. CONTATO E SUPORTE</h2>
+        <p>Para dúvidas sobre privacidade, solicitações de exclusão de dados ou suporte oficial, entre em contato exclusivamente através do nosso servidor oficial no Discord:</p>
+        <ul>
+            <li><strong>Servidor Oficial:</strong> KromaCoder | Central</li>
+            <li><strong>Desenvolvedor Responsável:</strong> David Alves (Fundador da KromaCoder)</li>
+        </ul>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 KromaCoder. Todos os direitos reservados.</p>
+        <p>Projeto independente, sem ligação com o Discord Inc. ou Google.</p>
+    </footer>
+
+    <script type="module">
+        try {
+            const { DiscordSDK } = await import('https://esm.sh/@discord/embedded-app-sdk');
+            const discordSdk = new DiscordSDK('1262923844180770827');
+            await discordSdk.ready();
+            console.log('Política carregada dentro do Discord Activity!');
+        } catch (e) {
+            console.log('Aberto fora do Discord (modo navegador normal).');
+        }
+    </script>
+</body>
+</html>
